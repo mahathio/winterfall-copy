@@ -2,7 +2,6 @@
 
 A cozy snowy pine forest at night, drawn entirely in coloured text. Includes a crackling fire, a sleeping cat, a cabin with a smoking chimney, fireflies, drifting fog and falling snow.
 
-![Winterfall screenshot](images/screenshot.png)
 
 ## Install
 
